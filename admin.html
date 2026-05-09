@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SideQuest</title>
+    <link rel="stylesheet" href="assets/css/output.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root">
+      <div class="min-h-screen bg-quest-bg">
+        <header id="header"></header>
+        <main class="pt-20 md:pt-24 pb-16 md:pb-24">
+          <div class="px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8"
+            >
+              <div>
+                <div class="flex items-center gap-2 mb-2">
+                  <div
+                    class="w-8 h-8 flex items-center justify-center rounded-full bg-quest-accent/10 border border-quest-accent/20"
+                  >
+                    <i class="ri-shield-star-line text-quest-accent"></i>
+                  </div>
+                  <h1
+                    class="font-cinzel font-black text-xl md:text-2xl text-quest-text"
+                  >
+                    Admin Panel
+                  </h1>
+                </div>
+                <p class="text-quest-textMuted text-sm">
+                  System control dashboard
+                </p>
+              </div>
+              <div
+                class="flex items-center gap-2 px-4 py-2 rounded-full bg-quest-accent/10 border border-quest-accent/30"
+              >
+                <i class="ri-user-settings-line text-quest-accent text-sm"></i
+                ><span
+                  class="font-cinzel text-xs text-quest-accent uppercase tracking-wider"
+                  >Administrator</span
+                >
+              </div>
+            </div>
+            <div
+              class="flex flex-wrap gap-2 mb-8 border-b border-quest-surfaceLight pb-4"
+            >
+              <button
+                class="px-5 py-2.5 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-accent text-quest-bg"
+              >
+                Dashboard</button
+              ><button
+                class="px-5 py-2.5 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30"
+              >
+                Users</button
+              ><button
+                class="px-5 py-2.5 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30"
+              >
+                Quests</button
+              ><button
+                class="px-5 py-2.5 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30"
+              >
+                Applications
+              </button>
+            </div>
+            <div class="space-y-6">
+              <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5"
+                >
+                  <div class="flex items-center justify-between mb-3">
+                    <div
+                      class="w-10 h-10 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-quest-accent"
+                    >
+                      <i class="ri-user-line text-lg"></i>
+                    </div>
+                    <span class="text-quest-textMuted text-xs">+12.5%</span>
+                  </div>
+                  <div class="font-cinzel font-black text-2xl text-quest-text">
+                    142
+                  </div>
+                  <div class="text-quest-textMuted text-xs mt-1">
+                    Total Users
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5"
+                >
+                  <div class="flex items-center justify-between mb-3">
+                    <div
+                      class="w-10 h-10 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-emerald-400"
+                    >
+                      <i class="ri-graduation-cap-line text-lg"></i>
+                    </div>
+                    <span class="text-quest-textMuted text-xs">+12.5%</span>
+                  </div>
+                  <div class="font-cinzel font-black text-2xl text-quest-text">
+                    98
+                  </div>
+                  <div class="text-quest-textMuted text-xs mt-1">Students</div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5"
+                >
+                  <div class="flex items-center justify-between mb-3">
+                    <div
+                      class="w-10 h-10 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-sky-400"
+                    >
+                      <i class="ri-briefcase-line text-lg"></i>
+                    </div>
+                    <span class="text-quest-textMuted text-xs">+12.5%</span>
+                  </div>
+                  <div class="font-cinzel font-black text-2xl text-quest-text">
+                    44
+                  </div>
+                  <div class="text-quest-textMuted text-xs mt-1">Clients</div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5"
+                >
+                  <div class="flex items-center justify-between mb-3">
+                    <div
+                      class="w-10 h-10 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-amber-400"
+                    >
+                      <i class="ri-map-2-line text-lg"></i>
+                    </div>
+                    <span class="text-quest-textMuted text-xs">+12.5%</span>
+                  </div>
+                  <div class="font-cinzel font-black text-2xl text-quest-text">
+                    67
+                  </div>
+                  <div class="text-quest-textMuted text-xs mt-1">
+                    Active Quests
+                  </div>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5 flex items-center gap-4"
+                >
+                  <div
+                    class="w-12 h-12 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-emerald-400"
+                  >
+                    <i class="ri-checkbox-circle-line text-xl"></i>
+                  </div>
+                  <div>
+                    <div class="font-cinzel font-black text-xl text-quest-text">
+                      312
+                    </div>
+                    <div class="text-quest-textMuted text-xs">
+                      Completed Quests
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5 flex items-center gap-4"
+                >
+                  <div
+                    class="w-12 h-12 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-amber-400"
+                  >
+                    <i class="ri-time-line text-xl"></i>
+                  </div>
+                  <div>
+                    <div class="font-cinzel font-black text-xl text-quest-text">
+                      28
+                    </div>
+                    <div class="text-quest-textMuted text-xs">
+                      Pending Applications
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5 flex items-center gap-4"
+                >
+                  <div
+                    class="w-12 h-12 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-quest-accent"
+                  >
+                    <i class="ri-coins-line text-xl"></i>
+                  </div>
+                  <div>
+                    <div class="font-cinzel font-black text-xl text-quest-text">
+                      ₱145,800
+                    </div>
+                    <div class="text-quest-textMuted text-xs">
+                      Total Revenue
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-5 flex items-center gap-4"
+                >
+                  <div
+                    class="w-12 h-12 flex items-center justify-center rounded-full bg-quest-surfaceLight/50 border border-quest-surfaceLight text-sky-400"
+                  >
+                    <i class="ri-bar-chart-line text-xl"></i>
+                  </div>
+                  <div>
+                    <div class="font-cinzel font-black text-xl text-quest-text">
+                      12.5%
+                    </div>
+                    <div class="text-quest-textMuted text-xs">
+                      Weekly Growth
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-6"
+              >
+                <h2 class="font-cinzel font-bold text-lg text-quest-text mb-4">
+                  System Overview
+                </h2>
+                <div class="space-y-3">
+                  <div
+                    class="flex items-center justify-between p-3 rounded-lg bg-quest-surfaceLight/50"
+                  >
+                    <div class="flex items-center gap-3">
+                      <i class="ri-user-add-line text-emerald-400"></i
+                      ><span class="text-quest-text text-sm"
+                        >New users this week</span
+                      >
+                    </div>
+                    <span class="font-cinzel font-bold text-emerald-400"
+                      >+18</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center justify-between p-3 rounded-lg bg-quest-surfaceLight/50"
+                  >
+                    <div class="flex items-center gap-3">
+                      <i class="ri-file-add-line text-amber-400"></i
+                      ><span class="text-quest-text text-sm"
+                        >Quests posted this week</span
+                      >
+                    </div>
+                    <span class="font-cinzel font-bold text-amber-400"
+                      >+12</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center justify-between p-3 rounded-lg bg-quest-surfaceLight/50"
+                  >
+                    <div class="flex items-center gap-3">
+                      <i class="ri-check-double-line text-sky-400"></i
+                      ><span class="text-quest-text text-sm"
+                        >Quests completed this week</span
+                      >
+                    </div>
+                    <span class="font-cinzel font-bold text-sky-400">+8</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+        <footer id="footer"></footer>
+      </div>
+    </div>
+    <script src="fetch-components.js"></script>
+  </body>
+</html>

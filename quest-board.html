@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SideQuest</title>
+  <link rel="stylesheet" href="assets/css/output.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="min-h-screen bg-quest-bg">
+    <header id="header"></header>
+    <main id="main" class="pt-20 md:pt-24">
+      <section class="py-12 md:py-16 text-center px-4">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-quest-accent/10 border border-quest-accent/30 mb-6">
+          <i class="ri-map-2-line text-quest-accent text-sm"></i><span
+            class="font-cinzel text-xs text-quest-accent uppercase tracking-widest">The Quest Board</span>
+        </div>
+        <h1 class="font-cinzel font-black text-2xl md:text-3xl lg:text-4xl text-quest-text mb-4">
+          Browse Available Quests
+        </h1>
+        <p class="font-inter text-quest-textMuted max-w-xl mx-auto text-sm md:text-base">
+          Find missions that match your skills. Filter by category,
+          difficulty, or budget to find your perfect quest.
+        </p>
+      </section>
+      <section class="pb-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto space-y-4">
+          <div
+            class="flex items-center bg-quest-surface/80 backdrop-blur-md border border-quest-surfaceLight rounded-full p-2">
+            <div class="w-10 h-10 flex items-center justify-center flex-shrink-0">
+              <i class="ri-search-line text-quest-textMuted text-lg"></i>
+            </div>
+            <input placeholder="Search quests by title or description..."
+              class="flex-1 bg-transparent text-quest-text placeholder-quest-textMuted text-sm md:text-base outline-none px-2"
+              type="text" value="" />
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <div class="flex flex-wrap gap-2">
+              <button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-accent text-quest-bg">
+                All</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Design</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Writing</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Code</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Errands
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <div class="flex flex-wrap gap-2">
+              <button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-accent text-quest-bg">
+                All</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Easy</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Medium</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Hard
+              </button>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-accent text-quest-bg">
+                All</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Normal</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                <i class="ri-alarm-warning-line mr-1"></i>Risky</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                <i class="ri-team-line mr-1"></i>Party
+              </button>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-accent text-quest-bg">
+                All Budgets</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                Under ₱500</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                ₱500 - ₱1000</button><button
+                class="px-4 py-2 rounded-full font-cinzel text-xs uppercase tracking-wider transition-all whitespace-nowrap bg-quest-surface border border-quest-surfaceLight text-quest-textMuted hover:text-quest-text hover:border-quest-accent/30">
+                ₱1000+
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pb-16 md:pb-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+          <div id="quest-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6"></div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer"></footer>
+  </div>
+  <script src="fetch-components.js"></script>
+  <script src="quests-data.js"></script>
+  <script src="quests-render.js"></script>
+</body>
+
+</html>

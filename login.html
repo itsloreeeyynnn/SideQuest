@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SideQuest</title>
+  <link rel="stylesheet" href="assets/css/output.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="min-h-screen bg-quest-bg">
+
+    <main class="pt-20 md:pt-24 pb-16 md:pb-24 flex items-center justify-center">
+      <div class="w-full max-w-md px-4 sm:px-6">
+        <div
+          class="bg-gradient-to-br from-quest-surface to-quest-surfaceLight border border-quest-surfaceLight rounded-xl p-6 md:p-8">
+          <div class="text-center mb-8">
+            <div
+              class="w-14 h-14 mx-auto mb-4 flex items-center justify-center rounded-full bg-quest-accent/10 border border-quest-accent/20">
+              <i class="ri-key-2-line text-quest-accent text-2xl"></i>
+            </div>
+            <h1 class="font-cinzel font-bold text-2xl text-quest-text mb-1">
+              Welcome Back, Adventurer
+            </h1>
+            <p class="text-quest-textMuted text-sm">
+              Sign in to continue your quest
+            </p>
+          </div>
+          <form class="space-y-5">
+            <div>
+              <label class="block text-quest-textMuted text-sm mb-2 font-cinzel uppercase tracking-wider">Email</label>
+              <div
+                class="flex items-center gap-2 px-4 py-3 rounded-lg bg-quest-bg/50 border border-quest-surfaceLight focus-within:border-quest-accent/50 transition-colors">
+                <i class="ri-mail-line text-quest-textMuted"></i><input placeholder="you@example.com"
+                  class="flex-1 bg-transparent text-quest-text text-sm outline-none placeholder-quest-textMuted/60"
+                  required="" type="email" value="" />
+              </div>
+            </div>
+            <div>
+              <label
+                class="block text-quest-textMuted text-sm mb-2 font-cinzel uppercase tracking-wider">Password</label>
+              <div
+                class="flex items-center gap-2 px-4 py-3 rounded-lg bg-quest-bg/50 border border-quest-surfaceLight focus-within:border-quest-accent/50 transition-colors">
+                <i class="ri-lock-line text-quest-textMuted"></i><input placeholder="Enter your password"
+                  class="flex-1 bg-transparent text-quest-text text-sm outline-none placeholder-quest-textMuted/60"
+                  required="" type="password" value="" /><button type="button"
+                  class="text-quest-textMuted hover:text-quest-text transition-colors">
+                  <i class="ri-eye-line"></i>
+                </button>
+              </div>
+            </div>
+            <button type="submit" disabled=""
+              class="w-full py-3.5 bg-gradient-to-r from-amber-300 to-amber-500 text-quest-bg font-cinzel font-bold text-sm rounded-full hover:opacity-90 transition-opacity disabled:opacity-40 whitespace-nowrap">
+              <span class="flex items-center justify-center gap-2"><i class="ri-login-circle-line"></i>Sign In</span>
+            </button>
+          </form>
+          <div class="flex items-center gap-3 my-6">
+            <div class="h-px bg-quest-surfaceLight flex-1"></div>
+            <span class="text-quest-textMuted text-xs">or</span>
+            <div class="h-px bg-quest-surfaceLight flex-1"></div>
+          </div>
+          <div class="space-y-2 mb-6">
+            <p class="text-quest-textMuted text-xs text-center mb-2">
+              Quick demo accounts:
+            </p>
+            <button
+              class="w-full py-2.5 rounded-lg bg-quest-surfaceLight/50 border border-quest-surfaceLight text-quest-textMuted text-sm hover:text-quest-text hover:border-quest-accent/30 transition-all flex items-center justify-center gap-2">
+              <i class="ri-user-line"></i>Alex (Student) — alex@example.com</button><button
+              class="w-full py-2.5 rounded-lg bg-quest-surfaceLight/50 border border-quest-surfaceLight text-quest-textMuted text-sm hover:text-quest-text hover:border-quest-accent/30 transition-all flex items-center justify-center gap-2">
+              <i class="ri-briefcase-line"></i>Mia (Client) —
+              mia@example.com
+            </button>
+          </div>
+          <p class="text-center text-quest-textMuted text-sm">
+            New to the guild?
+            <a class="text-quest-accent hover:underline font-medium"
+              href="/preview/a03782ee-fe53-47dc-9216-bece380ed726/9163762/register" data-discover="true">Create an
+              account</a>
+          </p>
+        </div>
+      </div>
+    </main>
+
+  </div>
+</body>
+
+</html>

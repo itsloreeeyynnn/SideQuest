@@ -1,0 +1,33 @@
+.bg-quest-bg {
+  background-color: #0B0F1A;
+}
+
+.bg-quest-surface {
+  background-color: #111827;
+}
+
+.bg-quest-surfaceLight {
+  background-color: #1F2937;
+}
+
+.bg-quest-accent {
+  --tw-bg-opacity: 1;
+  background-color: rgb(212 168 67 / var(--tw-bg-opacity, 1));
+}
+
+.text-quest-accent {
+  color: #F59E0B;
+}
+
+.text-quest-text {
+  color: #F9FAFB;
+}
+
+.text-quest-bg {
+  -tw-text-opacity: 1;
+  color: rgb(15, 23, 41 / var(--tw-text-opacity, 1));
+}
+
+.text-quest-textMuted {
+  color: #9CA3AF;
+}
